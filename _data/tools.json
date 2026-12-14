@@ -840,6 +840,14 @@
     "url": "https://everydaytoolz.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free square footage calculator for rooms and odd shapes — measure area, add rooms, and estimate flooring, tile, paint and concrete materials in the browser.",
+    "featured": false,
+    "name": "SqFeet Calculator Pro",
+    "pricing": "Free",
+    "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
