@@ -840,6 +840,14 @@
     "url": "https://everydaytoolz.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free solar calculator — system size, panels, battery, inverter and cost, with 31 tools for home and off-grid solar.",
+    "featured": false,
+    "name": "ProSolarCalculator",
+    "pricing": "Free",
+    "url": "https://prosolarcalculator.com/"
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
