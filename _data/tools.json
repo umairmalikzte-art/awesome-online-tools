@@ -840,6 +840,14 @@
     "url": "https://everydaytoolz.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free slope calculator with 34 tools — slope, grade, angle and line equation from two points, with a graph and step-by-step working.",
+    "featured": false,
+    "name": "Slope Calculator",
+    "pricing": "Free",
+    "url": "https://slopecalculator.app/"
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
