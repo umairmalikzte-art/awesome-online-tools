@@ -840,6 +840,14 @@
     "url": "https://everydaytoolz.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free grade and GPA calculator for students and teachers — weighted grades, final grade targets and GPA, no sign-up.",
+    "featured": false,
+    "name": "Calculate My Grades",
+    "pricing": "Free",
+    "url": "https://calculatemygrades.com/"
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
