@@ -840,6 +840,14 @@
     "url": "https://everydaytoolz.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free online graphing calculator — plot functions, inequalities, polar and parametric graphs in the browser, no download or sign-up.",
+    "featured": false,
+    "name": "GraphingPilot",
+    "pricing": "Free",
+    "url": "https://graphingpilot.com/"
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
